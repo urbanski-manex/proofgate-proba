@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProofGate: próba techniczna</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>ProofGate: próba techniczna</h1>
+<p>Strona sprawdza, czy ta przeglądarka uniesie ProofGate. Używa tylko zmyślonych danych i niczego nie wysyła.</p>
+
+<section>
+<h2>1. Obliczenia</h2>
+<p id="status" role="status">Start…</p>
+</section>
+
+<section>
+<h2>2. Praca bez sieci</h2>
+<p>Gdy krok 1 pokaże „Gotowe”, odłącz Wi-Fi lub kabel i odśwież stronę. Obliczenia powinny ruszyć ponownie.</p>
+</section>
+
+<section>
+<h2>3. Zapis i odczyt pliku</h2>
+<p><button id="direct">Zapisz wprost na dysk</button> <span id="direct-result"></span></p>
+<p><button id="download">Pobierz plik</button> a potem wczytaj go tutaj: <input id="upload" type="file" aria-label="Wczytaj pobrany plik"> <span id="fallback-result"></span></p>
+</section>
+
+<section>
+<h2>4. Wynik</h2>
+<p>Skopiuj tekst i wklej go w wątku projektu.</p>
+<textarea id="report" readonly aria-label="Wynik próby"></textarea>
+<p><button id="copy">Kopiuj wynik</button></p>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
